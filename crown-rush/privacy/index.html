@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crown Rush Privacy Policy</title>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <!--
+    DRAFT — This privacy policy has not been reviewed by counsel.
+    It is based on the Crown Rush store privacy-label drafts and producer decisions
+    as of December 1, 2026. It must be re-verified against the shipping binary,
+    privacy manifests, and current third-party SDK disclosures before any store
+    submission. It is not a legal opinion.
+  -->
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/">Tyler Kwok</a>
+      <nav>
+        <a href="/crown-rush/">Crown Rush</a>
+        <a href="/crown-rush/privacy/" aria-current="page">Privacy</a>
+        <a href="/crown-rush/support/">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Crown Rush Privacy Policy</h1>
+      <p class="meta">Effective date: December 1, 2026<br>Developer: Tyler Kwok<br>Contact: <a class="email" href="mailto:tkwok123@gmail.com">tkwok123@gmail.com</a></p>
+
+      <p>This policy describes how Crown Rush, a mobile game for iOS and Android (“the game,” “we,” or “us”), handles information. Crown Rush is published by Tyler Kwok. Please read this policy before you play. If you do not agree with it, please do not use the game.</p>
+      <p>This document reflects the planned practices for the first release: Google AdMob for ads, Firebase Analytics (Google Analytics for Firebase) for analytics, and Sentry for crash reporting. There are no user accounts and no in-app purchases. Some details may be updated once the shipping build and its privacy reports are verified.</p>
+
+      <h2>1. Who this game is for</h2>
+      <p>Crown Rush is intended for players 13 years of age and older. It is not directed at children under 13, and it is not a children’s or “Designed for Families” title. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information through the game, contact us at <a class="email" href="mailto:tkwok123@gmail.com">tkwok123@gmail.com</a> and we will take steps to delete it.</p>
+
+      <h2>2. Information we do not collect ourselves</h2>
+      <p>Crown Rush does not create accounts and does not ask you for your name, email address, phone number, payment details, contacts, photos, or precise location. There are no in-app purchases and no cloud saves, social features, or online leaderboards.</p>
+      <p>Your high score and settings (such as sound and haptics) are stored only on your device. We do not intend for analytics or crash-reporting events to upload that local data; this should be re-checked against the shipping build. That local data stays on the device unless a future version changes this practice, in which case this policy will be updated.</p>
+
+      <h2>3. Information processed by our service providers</h2>
+      <p>When you play, third-party software development kits (SDKs) in the game may collect or receive information automatically so we can show ads, understand how the game is used, and diagnose crashes. Those providers process data under their own policies, which are linked below. AdMob and Firebase Analytics are part of the same Google project family in the planned configuration.</p>
+
+      <h3>Google AdMob (advertising) and Firebase Analytics</h3>
+      <p>We use Google AdMob to show optional rewarded ads (for example, to continue a run) and interstitial ads between later runs, with a frequency cap. We use Google Firebase Analytics to understand how the game is used (for example, whether features work and where players run into problems).</p>
+      <p>AdMob and Firebase use device and advertising identifiers — including the iOS Identifier for Advertisers (IDFA) when you grant App Tracking Transparency (ATT) permission, and the Android advertising ID (AAID) — plus approximate location derived from IP address, for ads and analytics. This data is shared with Google. Firebase also assigns an app-instance identifier and may log app lifecycle events (such as sessions and screen views) and other usage events. AdMob may also collect or receive advertising data (such as ads you have seen), app interaction data (such as launches, taps, and video views), and diagnostic information used to operate and measure the ad SDK. We do not intend to request device location permission (such as Android’s coarse-location permission); approximate location comes from IP address, not from Location Services.</p>
+      <p>This information may be used for third-party advertising (including personalized ads, where allowed), analytics, and fraud prevention, security, and compliance, as described in Google’s disclosures. Data AdMob and Firebase collect is encrypted in transit using TLS, according to Google’s documentation.</p>
+      <p><strong>iOS App Tracking Transparency (ATT).</strong> On iOS, the game requests your permission through Apple’s App Tracking Transparency prompt before using IDFA or otherwise tracking you across apps and websites for personalized advertising. If you decline, we will not use IDFA for that tracking. Ads may still be shown in a limited or non-personalized form. Firebase may still use a vendor identifier (IDFV) on iOS when IDFA is not available.</p>
+      <p><strong>Consent in the EEA, United Kingdom, and Switzerland.</strong> For users in those regions, we use Google’s User Messaging Platform (UMP) to obtain consent before personalized ads. If you decline consent, ads should be limited or non-personalized, and the game remains playable. Some SDK activity, limited or non-personalized ads, and Firebase analytics events may still occur. The exact behavior will be described more precisely after those consent paths are implemented and tested.</p>
+      <p>You can also opt out of or limit personalized ads in your device settings, as described in section 6.</p>
+      <p>Google’s privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a><br>
+      How Google uses data from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a><br>
+      Firebase privacy information: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
+
+      <h3>Sentry (crash reporting)</h3>
+      <p>We use Sentry to collect crash and diagnostic data so we can find and fix bugs. This typically includes crash logs, stack traces, device and OS information, and similar diagnostics. Sentry IP storage is disabled in the intended configuration. We do not send your name or email to Sentry, and the game has no user account to attach. Sentry may use a random per-install identifier so crash reports can be grouped; that identifier is not an advertising ID (it is not IDFA or AAID). Sentry does not use this data for advertising or tracking. Session replay, screenshots, and view-hierarchy capture are intended to stay off.</p>
+      <p>Sentry’s privacy policy: <a href="https://sentry.io/privacy/">https://sentry.io/privacy/</a></p>
+
+      <h2>4. How we use information</h2>
+      <p>Information processed through the game is used to:</p>
+      <ul>
+        <li>Operate the game and show ads</li>
+        <li>Measure and improve ads and understand game usage</li>
+        <li>Diagnose crashes and keep the game working</li>
+        <li>Detect fraud and misuse related to advertising, and meet legal or compliance obligations</li>
+      </ul>
+      <p>We do not use first-party product personalization (there is no account or personalized content system). Personalized ads, when they run, are third-party advertising through AdMob, not first-party marketing by us. We do not operate an email list or first-party advertising program for Crown Rush.</p>
+
+      <h2>5. Sharing, sale, and retention</h2>
+      <p>AdMob and Firebase advertising and analytics data — including device and advertising identifiers and IP-derived approximate location — is shared with Google. Google’s advertising services may also share certain performance or advertising data with other entities that display ads, as Google describes in its own disclosures. Sentry processes crash and diagnostic data as a service provider so we can fix bugs.</p>
+      <p>We do not sell your personal information for money. Advertising identifiers and advertising data may be used for personalized advertising by Google and its advertising partners when you have authorized that use. Whether any of that activity is treated as a “sale” or “sharing” under a particular privacy law can depend on the law and on the facts. This policy has not been reviewed by counsel. You can opt out of personalized ads as described in section 6.</p>
+      <p><strong>Retention.</strong> We do not operate user accounts, so there is no Crown Rush account profile for us to keep. High scores and settings remain on your device until you delete the app or clear its data. Information processed by AdMob, Firebase, and Sentry is retained by those providers according to their policies and for as long as needed for the purposes described in this policy (advertising, analytics, and crash diagnosis), unless a shorter period is required by law or you make a valid deletion request that we can honor.</p>
+      <p>We do not claim a dedicated in-app data-deletion flow. The game has no account to delete.</p>
+
+      <h2>6. Your choices and rights</h2>
+      <h3>Personalized ads and tracking</h3>
+      <ul>
+        <li><strong>iOS:</strong> Use the App Tracking Transparency prompt if it appears, and use Settings → Privacy &amp; Tracking (and Apple Advertising, depending on your iOS version) to control tracking and reset your advertising identifier.</li>
+        <li><strong>Android:</strong> Use Settings → Google → Ads (the path can vary by device) to delete or reset your advertising ID (AAID) and to turn off ads personalization.</li>
+        <li>Google ad settings: <a href="https://adssettings.google.com/">https://adssettings.google.com/</a></li>
+        <li>EEA, UK, and Switzerland: use the UMP consent message in the game to grant or decline consent for personalized ads.</li>
+      </ul>
+
+      <h3>Local data</h3>
+      <p>You can remove locally stored high scores and settings by uninstalling Crown Rush or clearing the app’s data in your device settings.</p>
+
+      <h3>Access, deletion, and other requests</h3>
+      <p>To request access to, correction of, or deletion of personal information that we or our providers may hold, or to ask a question about this policy, email <a class="email" href="mailto:tkwok123@gmail.com">tkwok123@gmail.com</a>. Because we do not operate accounts, we may have little first-party data about you. We will consider your request and, where applicable, ask our service providers to honor it. We may need enough information to locate the relevant records (and we will not ask you for more than we need). We may also direct you to device-level controls, such as resetting your advertising ID. There is no in-app deletion flow.</p>
+
+      <h3>Privacy rights (including GDPR-style and CCPA-style rights)</h3>
+      <p>Depending on where you live — including the European Economic Area, the United Kingdom, Switzerland, and California — you may have rights to:</p>
+      <ul>
+        <li>Request access to personal information</li>
+        <li>Request correction or deletion</li>
+        <li>Request restriction of, or object to, certain processing</li>
+        <li>Withdraw consent where processing is based on consent (this does not affect processing that already occurred)</li>
+        <li>Data portability, where applicable</li>
+        <li>Lodge a complaint with a data protection supervisory authority</li>
+        <li>For California residents, rights to know, delete, and correct personal information, and to opt out of sale or sharing of personal information for cross-context behavioral advertising, to the extent those laws apply</li>
+      </ul>
+      <p>You can exercise these rights by emailing <a class="email" href="mailto:tkwok123@gmail.com">tkwok123@gmail.com</a>. We will not discriminate against you for exercising privacy rights. If we are unable to verify or fulfill a request, we will explain why, subject to the law that applies.</p>
+
+      <h2>7. Security and international processing</h2>
+      <p>Our advertising, analytics, and crash-reporting providers state that they encrypt data in transit (AdMob and Firebase: TLS; Sentry: HTTPS). No method of transmission or storage is completely secure. Service providers may process information in the United States or other countries. If you play the game from the EEA, UK, or Switzerland, your information may be transferred to countries that may not provide the same legal protections. Those providers are responsible for describing the safeguards they use, including in their own privacy policies.</p>
+
+      <h2>8. Third-party privacy policies</h2>
+      <ul>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+        <li>Firebase Privacy and Security: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+        <li>Sentry Privacy Policy: <a href="https://sentry.io/privacy/">https://sentry.io/privacy/</a></li>
+      </ul>
+      <p>Those sites and services are governed by their own terms and policies, not by this one.</p>
+
+      <h2>9. Changes to this policy</h2>
+      <p>We may update this policy from time to time. The effective date at the top will change when we do. The current version will be posted at this URL: <a href="https://benler123.github.io/crown-rush/privacy/">https://benler123.github.io/crown-rush/privacy/</a>.</p>
+
+      <h2>10. Contact</h2>
+      <p>Tyler Kwok<br>
+      Email: <a class="email" href="mailto:tkwok123@gmail.com">tkwok123@gmail.com</a><br>
+      Support page: <a href="https://benler123.github.io/crown-rush/support/">https://benler123.github.io/crown-rush/support/</a></p>
+
+      <p class="meta">© 2026 Tyler Kwok</p>
+    </main>
+
+    <footer class="site">
+      <p>© 2026 Tyler Kwok</p>
+      <p><a href="/crown-rush/support/">Support</a> · <a class="email" href="mailto:tkwok123@gmail.com">tkwok123@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
